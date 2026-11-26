@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Mohammed 👋
 
-<!--
-**engabdelwahad-alt/engabdelwahad-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 AI Engineering Student
+🏛️ University of Saida, Algeria 🇩🇿
 
-Here are some ideas to get you started:
+💻 Self-learning Software Engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧠 Interested in Artificial Intelligence, Software Development, and Problem Solving.
+
+🌱 Learning, experimenting, and building projects along the way.
+
+### Currently
+- Exploring Software Engineering.
+- Improving my programming skills.
+- Building personal projects.
+
+### Interests
+- Artificial Intelligence
+- Software Engineering
+- Programming
+- Problem Solving
+
+---
+
+*"Think deeply. Build wisely. Keep growing."*
