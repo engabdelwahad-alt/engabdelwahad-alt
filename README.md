@@ -22,4 +22,4 @@
 
 ---
 
-*"Think deeply. Build wisely. Keep growing."*
+
